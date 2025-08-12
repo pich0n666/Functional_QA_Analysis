@@ -1,0 +1,31 @@
+=== Registro de Envíos WhatsApp - 15/08/2025 ===
+
+[08:15:03] INFO    - Inicio proceso de envío para factura ID: 10234, cliente ID: 789
+[08:15:05] INFO    - Cliente autorizado para envío por WhatsApp: Sí
+[08:15:10] INFO    - Mensaje generado para envío:
+           "Estimado/a Cliente, adjuntamos su factura N° 10234. Gracias por su preferencia."
+[08:15:12] INFO    - Enviando mensaje a número: +5491122233344
+[08:15:15] ERROR   - Error de conexión con API WhatsApp: Timeout en la conexión
+[08:15:17] INFO    - Reintentando envío (Intento 2) para factura ID: 10234
+[08:15:20] INFO    - Enviando mensaje a número: +5491122233344
+[08:15:23] INFO    - Mensaje enviado exitosamente
+[08:15:25] INFO    - Fin proceso de envío para factura ID: 10234
+
+--------------------------------------------------
+
+[09:42:30] INFO    - Inicio proceso de envío para factura ID: 10235, cliente ID: 790
+[09:42:32] INFO    - Cliente autorizado para envío por WhatsApp: No
+[09:42:33] WARN    - No se envía mensaje por falta de autorización para cliente ID: 790
+[09:42:33] INFO    - Fin proceso de envío para factura ID: 10235
+
+--------------------------------------------------
+
+[10:05:00] INFO    - Inicio proceso de envío para factura ID: 10236, cliente ID: 791
+[10:05:02] INFO    - Cliente autorizado para envío por WhatsApp: Sí
+[10:05:04] INFO    - Mensaje generado para envío:
+           "Estimado/a Cliente, adjuntamos su factura N° 10236. Gracias por su preferencia."
+[10:05:07] INFO    - Enviando mensaje a número: +5491166677788
+[10:05:10] ERROR   - Número inválido: +5491166677788. Envío cancelado.
+[10:05:11] INFO    - Fin proceso de envío para factura ID: 10236
+
+--------------------------------------------------
